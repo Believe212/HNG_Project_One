@@ -24,8 +24,8 @@ Create a GET endpoint at /me that returns a JSON response in the format below:
 {
   "status": "success",
   "user": {
-    "email": "your_email@example.com",
-    "name": "Your Full Name",
+    "email": "believenosak@gmail.com",
+    "name": "Believe Nosakhare",
     "stack": "Python/Django"
   },
   "timestamp": "2025-10-15T12:34:56.789Z",
